@@ -119,3 +119,7 @@ Thumbs.db
 # Configuration files (add specific ones you want to ignore)
 config.local.*
 *.config.local
+
+# Checkpoints
+checkpoints*
+data/
